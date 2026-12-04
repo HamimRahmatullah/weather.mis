@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Country Explorer | Country Info & Weather</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a class="logo" href="#top">Country<span>Explorer</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#search-section">Search</a>
+        <a href="#results-section">Countries</a>
+        <a href="#footer">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero with the search form -->
+  <section class="hero" id="top">
+    <div class="hero-content">
+      <h1>Find any country. Check its capital's weather.</h1>
+      <p class="subtitle">Search by name to see the flag, population, languages and more, then open More Details for live weather.</p>
+
+      <form id="search-form" class="search-form">
+        <input type="text" id="search-input"
+          placeholder="Try Japan, Brazil, Germany..."
+          aria-label="Search for a country" required>
+        <button type="submit">Search Country</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Search section anchor used by the navbar -->
+  <span id="search-section"></span>
+
+  <!-- Results -->
+  <main class="container" id="results-section">
+    <div class="section-heading">
+      <h2 id="results-title">Featured countries</h2>
+      <span id="result-count" class="result-count"></span>
+    </div>
+
+    <p id="status-message" class="status-message" role="status">Loading countries...</p>
+
+    <!-- Country cards are added here by script.js -->
+    <div id="country-container" class="country-grid"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <p class="footer-title">Country<span>Explorer</span></p>
+      <p>Country data from
+        <a href="https://restcountries.com/" target="_blank" rel="noopener noreferrer">REST Countries</a>.
+        Weather data from
+        <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>.
+      </p>
+      <p class="footer-note">A beginner JavaScript project using fetch(), HTML and CSS.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
